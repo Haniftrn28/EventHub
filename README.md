@@ -35,5 +35,5 @@ Project ini membutuhkan database bernama **`EventHub`** dengan dua tabel utama:
 5. Akses website melalui browser di URL: `http://localhost/uas_251011700443_data_pendaftaran_event/index.php`.
 
 ## 🔐 Akun Demo Uji Coba
-* **Admin:** Username: `admin` | Password: `admin123`
+* **Admin:** Username: `Administrator_hani` | Password: `admin123`
 * **Peserta:** Username: `budi_santoso` | Password: `user123`
